@@ -1,0 +1,53 @@
+# Environments (block all .env files and variants, allow templates)
+.env
+.env.*
+.env.local
+.env.*.local
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Keys, certificates, and credential files
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.secret
+*service-account*.json
+*credentials*.json
+.supabase/
+
+# Logs and coverage
+*.log
+logs/
+.coverage
+coverage/
+htmlcov/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node / Frontend / Build outputs
+node_modules/
+dist/
+build/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+*.local
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

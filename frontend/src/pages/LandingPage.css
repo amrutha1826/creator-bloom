@@ -1,0 +1,504 @@
+.cb-page {
+  overflow-x: clip;
+}
+
+/* Hero */
+.cb-hero {
+  padding-block: 72px 84px;
+}
+
+.cb-hero-grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.cb-hero-title {
+  margin: 20px 0 18px;
+  font-family: var(--cb-font-display);
+  font-size: clamp(2.65rem, 5vw, 3.95rem);
+  font-weight: 600;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  color: var(--cb-text-primary);
+}
+
+.cb-hero-title em {
+  color: var(--cb-pink-500);
+  font-style: italic;
+}
+
+.cb-hero-subtitle {
+  margin: 0 0 28px;
+  max-width: 560px;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--cb-text-secondary);
+}
+
+.cb-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.cb-hero-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.cb-hero-note {
+  font-size: 0.8125rem;
+  color: var(--cb-text-muted);
+}
+
+/* Blueprint Card */
+.cb-blueprint-card {
+  background: linear-gradient(180deg, var(--cb-white) 0%, #fffaf9 100%);
+  border: 1px solid var(--cb-border-subtle);
+  border-radius: var(--cb-radius-lg);
+  padding: 28px;
+  box-shadow: var(--cb-shadow-md);
+}
+
+.cb-blueprint-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--cb-bg-beige-deep);
+}
+
+.cb-blueprint-kicker {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--cb-pink-500);
+}
+
+.cb-blueprint-title {
+  margin: 4px 0 0;
+  font-family: var(--cb-font-display);
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: var(--cb-text-primary);
+}
+
+.cb-blueprint-badge {
+  flex-shrink: 0;
+  padding: 5px 11px;
+  border-radius: var(--cb-radius-pill);
+  background-color: var(--cb-pink-50);
+  border: 1px solid var(--cb-border-pink);
+  color: var(--cb-pink-600);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.cb-blueprint-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-block: 20px;
+}
+
+.cb-blueprint-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px;
+  border-radius: var(--cb-radius-md);
+  background-color: var(--cb-bg-page);
+  border: 1px solid rgba(162, 134, 124, 0.14);
+}
+
+.cb-blueprint-code {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background-color: var(--cb-pink-100);
+  color: var(--cb-pink-600);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.cb-blueprint-item-title {
+  margin: 0 0 3px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--cb-text-primary);
+}
+
+.cb-blueprint-item-desc {
+  margin: 0;
+  font-size: 0.8375rem;
+  line-height: 1.5;
+  color: var(--cb-text-secondary);
+}
+
+.cb-blueprint-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--cb-bg-beige-deep);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--cb-text-muted);
+}
+
+/* Shared Section Styling */
+.cb-section {
+  padding-block: 84px;
+}
+
+.cb-section-beige {
+  background-color: var(--cb-bg-beige);
+  border-top: 1px solid var(--cb-border-subtle);
+  border-bottom: 1px solid var(--cb-border-subtle);
+}
+
+.cb-section-header {
+  max-width: 660px;
+  margin-bottom: 44px;
+}
+
+.cb-section-label {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--cb-pink-500);
+}
+
+.cb-section-title {
+  margin: 0 0 12px;
+  font-family: var(--cb-font-display);
+  font-size: clamp(2rem, 3.4vw, 2.7rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--cb-text-primary);
+}
+
+.cb-section-subtitle {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--cb-text-secondary);
+  line-height: 1.65;
+}
+
+/* Feature Previews */
+.cb-features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.cb-feature-card {
+  background-color: var(--cb-white);
+  border: 1px solid var(--cb-border-subtle);
+  border-radius: var(--cb-radius-lg);
+  padding: 28px;
+  box-shadow: var(--cb-shadow-sm);
+  transition:
+    transform 200ms var(--cb-ease),
+    border-color 200ms var(--cb-ease);
+}
+
+.cb-feature-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--cb-border-pink);
+}
+
+.cb-feature-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.cb-feature-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--cb-pink-100) 0%, var(--cb-bg-beige) 100%);
+  color: var(--cb-pink-600);
+}
+
+.cb-feature-tag {
+  padding: 4px 11px;
+  border-radius: var(--cb-radius-pill);
+  background-color: var(--cb-bg-beige-soft);
+  color: var(--cb-text-secondary);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.cb-feature-title {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--cb-text-primary);
+}
+
+.cb-feature-desc {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--cb-text-secondary);
+  line-height: 1.65;
+}
+
+/* Categories Band */
+.cb-categories-band {
+  padding-block: 44px;
+  background: linear-gradient(90deg, var(--cb-bg-blush) 0%, var(--cb-white) 50%, var(--cb-bg-beige-soft) 100%);
+  border-top: 1px solid var(--cb-border-subtle);
+  border-bottom: 1px solid var(--cb-border-subtle);
+}
+
+.cb-categories-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.cb-categories-copy {
+  max-width: 440px;
+}
+
+.cb-categories-title {
+  margin: 0 0 10px;
+  font-family: var(--cb-font-display);
+  font-size: 1.9rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--cb-text-primary);
+}
+
+.cb-categories-desc {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--cb-text-secondary);
+}
+
+.cb-categories-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 560px;
+}
+
+.cb-category-pill {
+  padding: 9px 16px;
+  border-radius: var(--cb-radius-pill);
+  background-color: var(--cb-white);
+  border: 1px solid var(--cb-border-subtle);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--cb-text-primary);
+  box-shadow: var(--cb-shadow-xs);
+}
+
+/* How It Works */
+.cb-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.cb-step-card {
+  background-color: var(--cb-white);
+  border: 1px solid var(--cb-border-subtle);
+  border-radius: var(--cb-radius-lg);
+  padding: 28px;
+  box-shadow: var(--cb-shadow-sm);
+}
+
+.cb-step-number {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 5px 12px;
+  border-radius: var(--cb-radius-pill);
+  background-color: var(--cb-pink-50);
+  border: 1px solid var(--cb-border-pink);
+  color: var(--cb-pink-600);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.cb-step-title {
+  margin: 0 0 10px;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--cb-text-primary);
+}
+
+.cb-step-desc {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--cb-text-secondary);
+  line-height: 1.65;
+}
+
+/* Roadmap */
+.cb-roadmap-shell {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 44px;
+  align-items: start;
+  background-color: var(--cb-white);
+  border: 1px solid var(--cb-border-subtle);
+  border-radius: var(--cb-radius-lg);
+  padding: 40px;
+  box-shadow: var(--cb-shadow-sm);
+}
+
+.cb-roadmap-desc {
+  margin: 0;
+  font-size: 0.96875rem;
+  color: var(--cb-text-secondary);
+  line-height: 1.7;
+}
+
+.cb-roadmap-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.cb-roadmap-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: var(--cb-radius-md);
+  background-color: var(--cb-bg-page);
+  border: 1px solid rgba(162, 134, 124, 0.16);
+}
+
+.cb-roadmap-icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background-color: var(--cb-pink-100);
+  color: var(--cb-pink-600);
+}
+
+.cb-roadmap-item-title {
+  margin: 0 0 3px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--cb-text-primary);
+}
+
+.cb-roadmap-item-desc {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--cb-text-secondary);
+  line-height: 1.55;
+}
+
+/* Bottom CTA */
+.cb-cta-band {
+  padding-block: 16px 88px;
+}
+
+.cb-cta-card {
+  text-align: center;
+  padding: 52px 32px;
+  border-radius: var(--cb-radius-lg);
+  background: linear-gradient(135deg, var(--cb-bg-blush) 0%, var(--cb-white) 52%, var(--cb-bg-beige) 100%);
+  border: 1px solid var(--cb-border-pink);
+  box-shadow: var(--cb-shadow-sm);
+}
+
+.cb-cta-title {
+  margin: 18px auto 12px;
+  max-width: 620px;
+  font-family: var(--cb-font-display);
+  font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1.14;
+  color: var(--cb-text-primary);
+}
+
+.cb-cta-subtitle {
+  margin: 0 auto 26px;
+  max-width: 540px;
+  font-size: 1rem;
+  color: var(--cb-text-secondary);
+}
+
+.cb-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 980px) {
+  .cb-hero-grid,
+  .cb-roadmap-shell,
+  .cb-categories-inner {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cb-steps-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .cb-hero {
+    padding-block: 44px 56px;
+  }
+
+  .cb-section {
+    padding-block: 56px;
+  }
+
+  .cb-features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cb-roadmap-shell {
+    padding: 26px 20px;
+  }
+
+  .cb-blueprint-card {
+    padding: 22px 18px;
+  }
+
+  .cb-blueprint-footer {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
